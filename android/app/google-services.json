@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "23215371648",
+    "project_id": "arorashopapp",
+    "storage_bucket": "arorashopapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23215371648:android:a44fe502022d3db8e03d65",
+        "android_client_info": {
+          "package_name": "com.arorashop.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNn5duc-ssrgZmD-UPdTM6LIxew23_JNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBcrvHX7T0Qf7sYsB8KS8ZQB9qOsLnE8sI</string>
+	<key>GCM_SENDER_ID</key>
+	<string>45606782948</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.gamersArena</string>
+	<key>PROJECT_ID</key>
+	<string>gamers-arena-bbb10</string>
+	<key>STORAGE_BUCKET</key>
+	<string>gamers-arena-bbb10.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:45606782948:ios:3b419b5a88b04825a0a9f1</string>
+</dict>
+</plist>
